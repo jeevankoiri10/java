@@ -2,5 +2,13 @@
     {
         "merged": "com.example.myapp-merged_res-31:/layout_activity_main.xml.flat",
         "source": "com.example.myapp-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/jeevan-koiri/.gradle/daemon/8.9/com.example.myapp-merged_res-31:/menu_main_menu.xml.flat",
+        "source": "/home/jeevan-koiri/.gradle/daemon/8.9/com.example.myapp-main-33:/menu/main_menu.xml"
+    },
+    {
+        "merged": "/home/jeevan-koiri/.gradle/daemon/8.9/com.example.myapp-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "/home/jeevan-koiri/.gradle/daemon/8.9/com.example.myapp-main-33:/layout/activity_main.xml"
     }
 ]
